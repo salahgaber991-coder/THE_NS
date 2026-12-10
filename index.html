@@ -1,12 +1,5 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>THE N'S</title>
 
-<style>
 * {
     margin: 0;
     padding: 0;
@@ -16,8 +9,8 @@
 body {
     font-family: Arial, sans-serif;
     min-height: 100vh;
-    background: linear-gradient(145deg, #7420a0, #35136f, #142b67, #087d83);
-    color: white;
+    background: linear-gradient(145deg, #050505, #111111, #1b160b);
+    color: #d4af37;
     padding: 45px 20px;
 }
 
@@ -35,19 +28,23 @@ body {
     width: 185px;
     height: 185px;
     border-radius: 50%;
-    border: 6px solid rgba(255,255,255,0.3);
-    background: rgba(255,255,255,0.12);
+    border: 3px solid #d4af37;
+    background: linear-gradient(145deg, #171717, #080808);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 58px;
     font-weight: bold;
+    color: #d4af37;
     margin: auto auto 25px;
+    box-shadow: 0 0 25px rgba(212,175,55,0.15);
 }
 
 .profile h1 {
     font-size: 38px;
     font-weight: bold;
+    color: #e4c66a;
+    letter-spacing: 2px;
 }
 
 .links {
@@ -60,20 +57,22 @@ body {
     display: flex;
     align-items: center;
     text-decoration: none;
-    color: white;
+    color: #e4c66a;
     padding: 24px;
     min-height: 125px;
     border-radius: 28px;
-    background: rgba(255,255,255,0.13);
-    border: 1px solid rgba(255,255,255,0.22);
-    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    background: linear-gradient(120deg, #171717, #242018);
+    border: 1px solid rgba(212,175,55,0.65);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.45);
     transition: 0.25s;
     backdrop-filter: blur(12px);
 }
 
 .link:hover {
     transform: translateY(-4px);
-    background: rgba(255,255,255,0.23);
+    background: linear-gradient(120deg, #252015, #302713);
+    border-color: #f5d778;
+    box-shadow: 0 5px 25px rgba(212,175,55,0.2);
 }
 
 .icon {
@@ -85,17 +84,15 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 38px;
-    font-weight: bold;
     margin-right: 22px;
+    overflow: hidden;
 }
 
-.instagram { color: #df1681; }
-.facebook { color: #1877f2; }
-.tiktok { color: #080808; }
-.telegram { color: #229ed9; }
-.instapay { color: #111827; }
-.vodafone { color: #e60000; }
+.icon svg {
+    width: 43px;
+    height: 43px;
+    display: block;
+}
 
 .info {
     flex: 1;
@@ -106,24 +103,26 @@ body {
     font-size: 25px;
     margin-bottom: 8px;
     overflow-wrap: anywhere;
+    color: #e4c66a;
 }
 
 .info p {
     font-size: 18px;
-    color: rgba(255,255,255,0.72);
+    color: #b9a46a;
 }
 
 .arrow {
     font-size: 35px;
-    color: rgba(255,255,255,0.65);
+    color: #d4af37;
     margin-left: 12px;
 }
 
 footer {
     text-align: center;
     margin-top: 55px;
-    color: rgba(255,255,255,0.65);
+    color: #b99a42;
     font-size: 14px;
+    letter-spacing: 2px;
 }
 
 @media(max-width: 450px) {
@@ -147,108 +146,15 @@ footer {
         width: 65px;
         height: 65px;
         min-width: 65px;
-        font-size: 32px;
         margin-right: 15px;
+    }
+
+    .icon svg {
+        width: 37px;
+        height: 37px;
     }
 
     .info h2 { font-size: 19px; }
     .info p { font-size: 15px; }
     .arrow { font-size: 27px; }
 }
-</style>
-</head>
-
-<body>
-
-<div class="container">
-
-    <div class="profile">
-        <div class="logo">TN</div>
-        <h1>THE N'S</h1>
-    </div>
-
-    <div class="links">
-
-        <a class="link" href="https://www.instagram.com/thensegypt?lqvp=MWVqb2JkenNkczVhOA==" target="_blank" rel="noopener">
-            <div class="icon instagram">◎</div>
-            <div class="info">
-                <h2>THE NSEGYPT</h2>
-                <p>Instagram</p>
-            </div>
-            <div class="arrow">↗</div>
-        </a>
-
-        <a class="link" href="https://www.instagram.com/amanyyoussefetman?jplx=MW02Nmx2b3hnMnJmdg==" target="_blank" rel="noopener">
-            <div class="icon instagram">◎</div>
-            <div class="info">
-                <h2>MS/AmanyETMAN</h2>
-                <p>Instagram</p>
-            </div>
-            <div class="arrow">↗</div>
-        </a>
-
-        <a class="link" href="https://www.facebook.com/share/1css81HPEH/?mibextid=wwXIfr" target="_blank" rel="noopener">
-            <div class="icon facebook">f</div>
-            <div class="info">
-                <h2>THE N'S</h2>
-                <p>Facebook</p>
-            </div>
-            <div class="arrow">↗</div>
-        </a>
-
-        <a class="link" href="https://www.facebook.com/share/1EPAkNJzc6/?mibextid=wwXIfr" target="_blank" rel="noopener">
-            <div class="icon facebook">f</div>
-            <div class="info">
-                <h2>MS/Amany Etman</h2>
-                <p>Facebook</p>
-            </div>
-            <div class="arrow">↗</div>
-        </a>
-
-        <a class="link" href="https://www.tiktok.com/@amanyyoussefetman?_r=1&_t=ZS-9BrC4DAXdES" target="_blank" rel="noopener">
-            <div class="icon tiktok">♪</div>
-            <div class="info">
-                <h2>TikTok</h2>
-                <p>tiktok.com</p>
-            </div>
-            <div class="arrow">↗</div>
-        </a>
-
-        <a class="link" href="https://t.me/BeitAlAmani" target="_blank" rel="noopener">
-            <div class="icon telegram">➤</div>
-            <div class="info">
-                <h2>Telegram</h2>
-                <p>t.me</p>
-            </div>
-            <div class="arrow">↗</div>
-        </a>
-
-        <a class="link" href="https://ipn.eg/S/eslam2591976/instapay/64zidj" target="_blank" rel="noopener">
-            <div class="icon instapay">↗</div>
-            <div class="info">
-                <h2>InstaPay</h2>
-                <p>ipn.eg</p>
-            </div>
-            <div class="arrow">↗</div>
-        </a>
-
-        <a class="link" href="https://vf.eg/vfcash?id=mt&qrId=b3Bm6l" target="_blank" rel="noopener">
-            <div class="icon vodafone">V</div>
-            <div class="info">
-                <h2>Vodafone Cash</h2>
-                <p>vf.eg</p>
-            </div>
-            <div class="arrow">↗</div>
-        </a>
-
-    </div>
-
-    <footer>
-        THE N'S
-    </footer>
-
-</div>
-
-</body>
-              </html>
-              
